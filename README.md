@@ -1,35 +1,30 @@
-<img width="1983" height="793" alt="LOGOBARBARA" src="https://github.com/user-attachments/assets/a5ea09de-ec00-43aa-8b7c-3ac0844cfd44" />
-<div align="center">
+<h1 align="center">Hi, I’m Bárbara Nicolly</h1>
 
-<h2 align="center" class="heading-element" dir="auto">Contact</h2>
-<a href="https://www.linkedin.com/in/b%C3%A1rbaranicollyg/" target="_blank">
-  <img align="center" width="26px" src="https://camo.githubusercontent.com/431ee030a15cd45e1e9d968d3731105084b2aa62e480772027ecb8bdd90a0eac/68747470733a2f2f75706c6f61642e77696b696d656469612e6f72672f77696b6970656469612f636f6d6d6f6e732f632f63612f4c696e6b6564496e5f6c6f676f5f696e697469616c732e706e67" style="max-width: 100%;">
-</a>
-<a href="mailto:barbaranicolly@hotmail.com" target="_blank">
-  <img align="center" width="26px" src="https://cdn.simpleicons.org/gmail/D14836" style="max-width: 100%;">
-</a>
+<p align="center">
+  <b>Aspiring Junior Java Backend Developer</b><br>
+  Systems Analysis and Development student based in Portugal
+</p>
 
-</div>
-<h2 align="center" class="heading-element" dir="auto">About Me</h2>
+<h2 align="center">About Me</h2>
 
-<div align="center">
-  
-**Software developer student** passionate about solving real-world problems through technology.
+<p align="center">
+  I’m currently focused on Java and Spring Boot, and I also know Python, HTML and CSS.<br>
+  I’m learning through college classes and personal projects, and my goal is building applications that solve real problems.
+</p>
 
-Hi! I’m Bárbara Nicolly, a Systems Analysis and Development student based in Portugal 🇵🇹.
+<h2 align="center">Tech Stack</h2>
 
-I’m currently focused on Java and Object-Oriented Programming, while also building my knowledge of Python, Git and GitHub.
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=java,python,html,css,git,github" alt="Java, Python, HTML, CSS, Git, GitHub">
+</p>
 
-My goal is to become a Junior Java Backend Developer and build a career in software development. I’m currently learning and practicing through personal projects, with plans to deepen my skills in Spring Boot, REST APIs, SQL and databases.
+<h2 align="center">Contact</h2>
 
-
-
-</div>
-
-<h2 align="center" class="heading-element" dir="auto">Tech Stack</h2>
-
-<div align="center">
-  
-![My Skills](https://skillicons.dev/icons?i=java,python,html,css,git,github)
-
-</div>
+<p align="center">
+  <a href="https://www.linkedin.com/in/b%C3%A1rbaranicollyg/">
+    <img width="40" src="https://skillicons.dev/icons?i=linkedin" alt="LinkedIn">
+  </a>
+  <a href="mailto:barbaranicolly@hotmail.com">
+    <img width="40" src="https://skillicons.dev/icons?i=gmail" alt="Email">
+  </a>
+</p>
